@@ -1,6 +1,7 @@
 # SecureMe
-🛡️ SecureMe: Privacy-First Breach Detector
-SecureMe is a high-security Python dashboard that audits password safety against 12.5 billion+ leaked credentials without ever exposing the user's secret to the internet.
+<p>🛡️ SecureMe: Privacy-First Breach Detector
+SecureMe is a high-security Python dashboard that audits password safety against 12.5 billion+ leaked credentials without ever exposing the user's secret to the internet.</p>
+
 🔗 Launch Live App : https://secureme-kst3cubgmuywbmoopeksku.streamlit.app/
 🚀 What makes SecureMe special?
 Zero-Knowledge Audit: Uses k-Anonymity via the Have I Been Pwned API. Only 5 characters of a password's hash are transmitted; your actual password stays 100% local.
